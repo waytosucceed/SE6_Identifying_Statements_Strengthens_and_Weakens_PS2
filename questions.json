@@ -1,0 +1,273 @@
+{
+  "heading": "SE6_Identifying Which Statement Weakens The Argument",
+  "topics": [
+    {
+      "heading": "Identifying Which Statement Weakens The Argument",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Ravi argues that people should stop shopping online and buy only from local shops.<br>“Online shopping is harming local businesses,” he says. “If we stop buying online, local shops will survive and communities will become stronger.”<br><br>Which one of the following statements, if true, most weakens Ravi’s argument?"
+    ],
+    "options": [
+      { "text": "Some local shops also sell their products online." },
+      { "text": "Online shopping is convenient for people with limited mobility." },
+      { "text": "Many local shops struggle to compete with large online companies." },
+      { "text": "Communities benefit when people interact face to face." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Elena says that schools should remove homework completely.<br>“Students already spend many hours at school,” she explains. “Homework only adds stress and does not improve learning.”<br><br>Which one of the following statements, if true, most weakens Elena’s argument?"
+    ],
+    "options": [
+      { "text": "Some students feel stressed by large amounts of homework." },
+      { "text": "Students have different amounts of free time at home." },
+      { "text": "Teachers sometimes give too much homework." },
+      { "text": "Homework can help students practise skills learned in class." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Rina argues:<br>“Since there are so many online videos and tutorials, students no longer need teachers. Everything can be learned independently using the internet.”<br><br>Which one of the following statements, if true, most weakens Rina’s argument?"
+    ],
+    "options": [
+      { "text": "Some students struggle to stay motivated when learning without a teacher." },
+      { "text": "Online information is sometimes confusing or misleading." },
+      { "text": "Teachers help students understand mistakes and give feedback that videos cannot." },
+      { "text": "Not all students have equal access to the internet at home." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Hassan says:<br>“School uniforms should be removed because students will feel more comfortable and relaxed if they can wear their own clothes.”<br><br>Which one of the following statements, if true, most weakens Hassan’s argument?"
+    ],
+    "options": [
+      { "text": "Some students feel anxious about choosing clothes every day." },
+      { "text": "Students can still feel uncomfortable even when wearing their own clothes." },
+      { "text": "Wearing personal clothes can increase pressure to follow fashion trends." },
+      { "text": "Schools have different rules about appropriate clothing." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Elena claims:<br>“Homework should be completely removed because students learn everything they need during school hours.”<br><br>Which one of the following statements, if true, most weakens Elena’s argument?"
+    ],
+    "options": [
+      { "text": "Some students forget lessons if they do not practise them again at home." },
+      { "text": "Homework helps students practise and remember what they learned in class." },
+      { "text": "Students already spend many hours at school each day." },
+      { "text": "Too much homework can cause stress for some students." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "<b>Argument</b>: \"We must ban the use of plastic straws immediately to save our oceans. Studies show that plastic straws make up a visible portion of the plastic waste found on beaches, and since they are not essential for most people to drink, removing them is the most effective way to end marine pollution.\"<br><br><b>Which one of these statements, if true, most weakens the argument?</b>"
+    ],
+    "options": [
+      { "text": "Many disabled individuals require flexible plastic straws to drink safely and independently." },
+      { "text": "Paper and metal alternatives to plastic straws are more expensive for small businesses to purchase." },
+      { "text": "Plastic straws account for less than 0.03% of the total mass of plastic entering the ocean each year." },
+      { "text": "Some coastal cities have already implemented straw bans without seeing a decrease in local tourism." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Aisha argues:<br>“Group projects should replace individual assignments because students learn better when working together.”<br><br>Which one of the following statements, if true, most weakens Aisha’s argument?"
+    ],
+    "options": [
+      { "text": "Not all students contribute equally in group work." },
+      { "text": "Some students prefer working alone." },
+      { "text": "Group projects can help students share ideas." },
+      { "text": "Group work takes more time to organise." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A company director argues: \"Our productivity has increased by 15% since we mandated that all employees work from the office five days a week. This proves that people are lazier and less focused when they work from home, and therefore, remote work should be permanently abolished to ensure maximum output.\"<br><br><b>Which one of these statements, if true, most weakens the director’s argument?</b>"
+    ],
+    "options": [
+      { "text": "Many employees report feeling more stressed and having a poorer work-life balance since returning to the office." },
+      { "text": "The company recently invested in new high-speed software that automates 30% of the manual tasks employees used to perform." },
+      { "text": "Other companies in the same industry allow their staff to work from home two days a week." },
+      { "text": "The office building’s electricity and maintenance costs have risen significantly since the staff returned." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A health blogger claims: \"A study of 5,000 people found that those who take a daily 'Super-V' vitamin supplement have significantly lower rates of heart disease than those who take no supplements at all. Therefore, if you want to protect your heart, you should start taking 'Super-V' every morning.\"<br><br><b>Which one of these statements, if true, most weakens the blogger’s argument?</b>"
+    ],
+    "options": [
+      { "text": "'Super-V' supplements are more expensive than most other brands of multivitamins." },
+      { "text": "Some people find it difficult to swallow large vitamin pills and prefer liquid versions." },
+      { "text": "People who are health-conscious enough to take daily supplements are also more likely to exercise and eat a balanced diet." },
+      { "text": "Taking too much of certain vitamins can occasionally cause mild stomach upset or headaches." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Arjun argues that schools should remove science laboratory sessions.<br>“Students already learn the theory in class,” he says. “Lab work only takes extra time and does not improve understanding.”<br><br>Which one of the following statements, if true, most weakens Arjun’s argument?"
+    ],
+    "options": [
+      { "text": "Some students feel nervous during practical experiments." },
+      { "text": "Laboratory sessions require special equipment." },
+      { "text": "Practical experiments help students understand scientific concepts more clearly." },
+      { "text": "Science classes already have a heavy syllabus." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "“The university should replace all in-person lectures with recorded videos. Students can pause, rewind, and watch anytime, so recorded lectures will naturally lead to better learning outcomes than live classes.”<br><br>Which one of these statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "Some students prefer learning independently rather than in classrooms." },
+      { "text": "Universities can save money on electricity and classroom maintenance." },
+      { "text": "Many students procrastinate and fail to watch recorded lectures on time." },
+      { "text": "Video platforms now support high-quality streaming." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "“Governments should replace human judges with AI systems in courts. AI does not experience emotions or bias, so its decisions will be fairer and more accurate.”<br><br>Which one of these statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "AI systems require large amounts of data to function properly." },
+      { "text": "Developing legal AI software is expensive." },
+      { "text": "Court cases often take a long time to resolve." },
+      { "text": "AI systems learn from past data that may already contain human bias." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "“Schools should allow students to use AI tools for all exams. Since AI gives instant answers, it will help students perform better and show their true potential.”<br><br>Which one of these statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "Some students feel anxious using new technology during exams." },
+      { "text": "Exams are designed to test a student’s own understanding, not tool usage." },
+      { "text": "AI tools require a stable internet connection." },
+      { "text": "Many workplaces already use AI tools." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "“Companies should eliminate all coffee breaks. Short breaks interrupt focus, so removing them will increase productivity throughout the day.”<br><br>Which one of these statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "Short breaks help restore concentration and prevent mental fatigue." },
+      { "text": "Some employees enjoy socialising during breaks." },
+      { "text": "Coffee can easily be provided by the companies." },
+      { "text": "Different employees have different work habits." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "“Parents should stop children from playing outdoor games. Outdoor play carries a risk of injury, so keeping children indoors will make them healthier and safer.”<br><br>Which one of these statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "Some children prefer outdoor games to video games." },
+      { "text": "Weather conditions are not always suitable for outdoor play." },
+      { "text": "Outdoor games can be educational." },
+      { "text": "Regular outdoor activity improves physical health and reduces obesity." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "“Students should no longer be allowed to use calculators in math classes. Relying on calculators makes students weak in basic arithmetic, so banning them will improve students’ mathematical ability.”<br><br>Which one of the following statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "Some students feel anxious when they are not allowed to use calculators." },
+      { "text": "Calculators are expensive and not all students own one." },
+      { "text": "Students who understand concepts well can still use calculators without losing arithmetic skills." },
+      { "text": "Many competitive exams allow calculators." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Leila claims:<br>“Children should not be given household chores because chores take away time from studying, and more study time always leads to better grades.”<br><br>Which one of the following statements, if true, most weakens Leila’s argument?"
+    ],
+    "options": [
+      { "text": "Chores can teach time management and responsibility, which improve academic performance." },
+      { "text": "Some children dislike doing chores." },
+      { "text": "Parents often argue with children about chores." },
+      { "text": "Not all households assign the same chores." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Omar says: “Companies should monitor employees through tracking software. When workers know they are being watched, they work harder, so productivity will increase.”<br><br>Which one of the following statements, if true, most weakens Omar’s argument?"
+    ],
+    "options": [
+      { "text": "Employees feel uncomfortable when their activities are monitored." },
+      { "text": "Monitoring software is costly to install." },
+      { "text": "Constant surveillance increases stress, which reduces long-term productivity." },
+      { "text": "Some companies already use tracking software." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "“The city should install CCTV cameras on every street. People are less likely to commit crimes when they know they are being watched, so crime rates will fall.”<br><br>Which one of the following statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "CCTV cameras are expensive to install and maintain." },
+      { "text": "Some citizens feel uncomfortable being constantly monitored." },
+      { "text": "Police departments still need officers on the streets." },
+      { "text": "Many crimes occur in areas where cameras are already installed." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "“Students should be grouped by ability level instead of mixed classrooms. When students are surrounded by peers at the same level, learning will be faster and more effective.”<br><br>Which one of the following statements, if true, most weakens the argument?"
+    ],
+    "options": [
+      { "text": "Some students feel more confident when placed with similar peers." },
+      { "text": "Schools may find it difficult to accurately measure student ability." },
+      { "text": "Mixed-ability classrooms allow weaker students to learn from stronger ones." },
+      { "text": "Parents often prefer smaller class sizes." }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
